@@ -1,0 +1,213 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: #1a1a1a;
+  background: #fff;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Navbar */
+.navbar {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 1rem 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.links {
+  display: none;
+}
+
+.links a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.buttons a {
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  margin-left: 10px;
+  font-weight: 500;
+}
+
+.login {
+  color: #5a3df5;
+}
+
+.signup {
+  background: #5a3df5;
+  color: #fff;
+}
+
+/* About Section */
+.about {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.about .label {
+  color: #5a3df5;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.about h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.about .desc {
+  color: #666;
+  font-size: 1rem;
+}
+
+/* Journey Section */
+
+.journey {
+  background: #f8f9fb;
+  padding: 60px;
+}
+
+.journey-inner {
+  display: flex;
+  flex-direction: row-reverse; /* image on left */
+  align-items: center;
+  gap: 60px;
+}
+
+.text .top-text {
+  color: #5a3df5;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.text h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+.text .sub {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px 15px;
+}
+
+.stats h3 {
+  color: #5a3df5;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.stats p {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.image img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Logos Section */
+.logos-section {
+  background: #fff;
+  border-top: 1px solid #eee;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.logos-subtitle {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 40px;
+}
+
+.logos-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.logo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #555;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.logo-item svg {
+  color: #5a3df5;
+  width: 28px;
+  height: 28px;
+}
+
+.logo-item:hover {
+  transform: scale(1.05);
+  color: #000;
+}
+
+
+/* Desktop View */
+@media screen and (min-width: 768px) {
+  .links {
+    display: flex;
+  }
+
+  .journey-inner {
+    flex-direction: row;
+    align-items: center;
+    gap: 60px;
+  }
+
+  .text, .image {
+    flex: 1;
+  }
+
+  .stats {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .about h1 {
+    font-size: 2.5rem;
+  }
+
+  .text h2 {
+    font-size: 2rem;
+  }
+}
